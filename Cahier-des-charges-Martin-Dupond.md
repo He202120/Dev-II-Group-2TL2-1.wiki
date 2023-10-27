@@ -41,12 +41,11 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-Le client souhaite un logiciel développé en python avec la possibilité de créer et se connecter sur plusieurs profils lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent comme:
+Le client souhaite un logiciel développé en python avec la possibilité de créer, se connecter sur plusieurs profils et lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent comme:
 * La liste des suspects
 * Les différents lieux concernés
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 * Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
-* 
 
 ### Implémentation supplémentaire pour les preuves
 
@@ -54,8 +53,8 @@ M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un poin
 
 ### Outils complémentaire
 
-*Une interface qui va calculer automatiquement le pourcentage de probabilité qu'un suspect soit potentiellement coupable
-*
+* Une interface qui va calculer automatiquement le pourcentage de probabilité qu'un suspect soit potentiellement coupable
+* 
 
 ### Système de notification
 La cliente souhaite avoir la possibilité de recevoir des notifications sous forme SMS pour les erreurs urgentes ou sous format mail pour les moins urgentes. Cependant,  il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
