@@ -46,6 +46,14 @@ Le client souhaite un logiciel développé en python lui permettant de centralis
 * Les différents lieux concernés
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 
+### Implémentation supplémentaire pour les preuves
+
+M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un point de vue satellitaire à l'aide d'une interface, l'enqueteur voudrait aussi l'ajout d'enregistrement audio (intérrogatoire).
+
+### Outils complémentaire
+
+
+
 ### Système de notification
 La cliente souhaite avoir la possibilité de recevoir des notifications sous forme SMS pour les erreurs urgentes ou sous format mail pour les moins urgentes. Cependant,  il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
 
