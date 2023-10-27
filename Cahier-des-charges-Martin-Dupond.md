@@ -7,14 +7,14 @@ Zanmo Kenfack Wilfried
 ***
 
 ## Description du client
-Mr Martin Dupond travaille dans la police depuis plus de 15 ans, il s'occupe plus particulièrement des enquêtes criminelles. Il se charge de résoudre les enquêtes et d'enregistrer toutes les informations qui les concerne.
+Monsieur Martin Dupond travaille dans la police depuis plus de 15 ans, il se spécialise dans les enquêtes criminelles. Son rôle consiste à résoudre les enquêtes et à enregistrer toutes les informations qui y sont liées.
 
 ***
 
 ## Présentation du Projet et de la problématique
-L'enqueteur Dupond s'est retrouvé submerger d'une quantité conséquente de documents d'enquêtes. Il est donc très difficile d'organiser et de retrouver les éléments d'une enquête dont il aurait besoin, ce qui lui coûte énormement de temps qui pourrait être utiliser dans d'autres activités.
+L'enquêteur Dupond se trouve submergé par une quantité considérable de documents d'enquêtes. Il est donc très difficile d'organiser et de retrouver les éléments nécessaires pour une enquête, ce qui lui coûte énormément de temps qui pourrait être utilisé à d'autres activités.
 
-Mr Dupond souhaiterait disposer d'un outil lui facilitant la gestion d'enquêtes, leurs encodages, leurs informations,... le tout pour reduire la quantité de documents papier.
+Monsieur Dupond souhaite disposer d'un outil facilitant la gestion d'enquêtes, y compris leur enregistrement, leurs informations, le tout dans le but de réduire la quantité de documents papier
 
 ***
 
