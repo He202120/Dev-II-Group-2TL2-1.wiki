@@ -19,9 +19,11 @@ Mr Dupond souhaiterait disposer d'un outil lui facilitant la gestion d'enquêtes
 ***
 
 ## Objectif du client
-Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer à d'autres activités, Mr.Dupond apprécierai être en possession d'un produit de gestion spécialisé dans le travail d'enquêteur; un logiciel permettant d'enregistrer, analyser, modifier et effacer les enquêtes ainsi que toutes ces informations et éléments. Nous parlons ici d'un logiciel offrant la capacité de se renseigné sur n'importe quelle enquête en très peu de temps.
+Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer à d'autres activités, Mr.Dupond voudrais être en possession d'une application de gestion spécialisé dans le travail d'enquêteur; un logiciel permettant d'enregistrer, analyser, modifier et effacer les enquêtes ainsi que toutes ses informations et éléments. Il offrirait la capacité de se renseigné sur n'importe quelle enquête en très peu de temps.
 
-De plus, le logiciel devra être utilisable par la totalité du corps de police chargé des enquêtes et devra donc respecter certaines norme d'ergonomie, notamment avec l'interface.
+De plus, le logiciel devra être utilisable par la totalité du corps de police chargé des enquêtes et devra donc respecter certaines normes d'ergonomie, notamment avec l'interface.
+
+***
 
 ## Les intervenants
 Du coté client nous avons Mme Durand qui est une développeuse web full stack s'occupant de la maintenance de plusieurs sites se trouvant sur des hebergeurs différents. Le prestataire est M.Charlier développeur en freelance depuis 5ans, il a l'habitude de travailler en python et s'occupe de maintenance serveur depuis 2ans. Il s'occupera de la partie développement en ce qui concerne la partie maintenance la cliente a précisé qu'elle pouvait s'en charger.
