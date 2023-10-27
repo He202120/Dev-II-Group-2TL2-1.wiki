@@ -44,7 +44,7 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 Le client souhaite un logiciel développé en python lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent comme:
 * La liste des suspects
 * Les différents lieux concernés
-* Les preuves (empreintes,analyse d'ADN,enregistrement audio et visuel,...)
+* Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 
 ### La Gestion des erreurs
 Le logiciel devra aussi être capable de fournir des indices sur ce qui pose problème avec par exemple un indicateur de performance qui pourrait fournir les délais ou temps de chargement de la page. Il devra aussi être capable de diagnostiquer si il s'agit d'une erreur dans le code du site avec par exemple une [Error 500](https://developer.mozilla.org/fr/docs/Web/HTTP/Status/500) en http, une erreur du coté serveur ou encore une erreur au niveau de la connectivité ip.
