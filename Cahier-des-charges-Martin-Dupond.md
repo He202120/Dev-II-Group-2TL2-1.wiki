@@ -31,7 +31,7 @@ Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
 Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
 
 ## Les utilisateurs et public cible
-Le programme sera exploité par Mme Durand dans la gestion de maintenance des sites web de ses clients. Il y aura aussi des avantages pour les clients qui auront de meilleures temps de réactions en ce qui concerne la gestion d'erreurs pour leurs sites web.
+Le programme sera exploité par M.Dupond et ses collègues travaillant aussi sur les enquêtes. 
 
 ## Planification et organisation
 Les intervenants se sont accordés sur une réunion de feedback toutes les deux semaines, le projet devra être réalisé pour la seconde moitié de décembre. La présentation sera réalisée par M.Charlier pour Mme.Durand qui pourra évaluer l'avancée du projet et si il y a des modifications a faire.
