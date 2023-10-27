@@ -7,6 +7,11 @@ zanmo kenfack wilfried
 ## Description du client
 Mr Martin Dupond travaille dans la police depuis plus de 15 ans, il s'occupe plus particulièrement des enquêtes criminelles. Il se charge de résoudre les enquêtes et d'enregistrer toutes les informations qui les concerne.
 
+## Présentation du Projet et de la problématique
+L'enqueteur Dupond s'est retrouvé submerger d'une quantité conséquente de documents d'enquêtes. Il est donc très difficile d'organiser et de retrouver les éléments d'une enquête dont il aurait besoin, ce qui lui coûte énormement de temps qui pourrait être utiliser dans d'autres activités.
+
+Mr Dupond souhaiterait disposer d'un outil lui facilitant la gestion d'enquêtes, leurs encodages, leurs informations,... le tout pour reduire la quantité de documents papier.
+
 ## Objectif du client
 Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer au développement Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web sur une interface web. La maintenance lui prend énormement de temps ce qui a un impact sur le développement et donc une perte de clients potentiels. 
 
