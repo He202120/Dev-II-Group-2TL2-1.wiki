@@ -67,5 +67,5 @@ Le client pourrait avoir la possibilité de recevoir des notifications sous form
 Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
 
 ## Le coût du projet 
-Estimation du temps de travail: 50 heures
+Estimation du temps de travail: 50 heures  
 tarif par heure: 52€/h
