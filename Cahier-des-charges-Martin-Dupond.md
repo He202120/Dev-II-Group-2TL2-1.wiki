@@ -83,3 +83,6 @@ Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un 
 ## Le coût du projet 
 Estimation du temps de travail: 50 heures  
 tarif par heure: 52€/h
+
+## MVP
+Un programme qui va gérer plusieurs enquêtes en les regroupant et en les catégorisant par rapport à la gravité des faits et à la date de l’enquête. Chaque enquête sera implémentée avec différentes catégories comme le type d’enquête (infraction, délit, crime), la liste des suspects, le lieu du crime, la date ou encore les preuves et les témoins.
