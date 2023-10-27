@@ -13,7 +13,7 @@ L'enqueteur Dupond s'est retrouvé submerger d'une quantité conséquente de doc
 Mr Dupond souhaiterait disposer d'un outil lui facilitant la gestion d'enquêtes, leurs encodages, leurs informations,... le tout pour reduire la quantité de documents papier.
 
 ## Objectif du client
-Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer au développement Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web sur une interface web. La maintenance lui prend énormement de temps ce qui a un impact sur le développement et donc une perte de clients potentiels. 
+Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer à d'autres activités, Mr.Dupond  
 
 ## Les intervenants
 Du coté client nous avons Mme Durand qui est une développeuse web full stack s'occupant de la maintenance de plusieurs sites se trouvant sur des hebergeurs différents. Le prestataire est M.Charlier développeur en freelance depuis 5ans, il a l'habitude de travailler en python et s'occupe de maintenance serveur depuis 2ans. Il s'occupera de la partie développement en ce qui concerne la partie maintenance la cliente a précisé qu'elle pouvait s'en charger.
