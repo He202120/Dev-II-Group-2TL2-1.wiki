@@ -26,7 +26,8 @@ L'objectif final est de pouvoir obtenir et optimiser son temps, pouvant être r�
 ***
 
 ## Les intervenants
-Du coté client nous avons M.Dupond qui est un enquêteur de police. Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
+Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
+Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
 
 ## Les utilisateurs et public cible
 Le programme sera exploité par Mme Durand dans la gestion de maintenance des sites web de ses clients. Il y aura aussi des avantages pour les clients qui auront de meilleures temps de réactions en ce qui concerne la gestion d'erreurs pour leurs sites web.
