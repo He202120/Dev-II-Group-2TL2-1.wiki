@@ -41,10 +41,10 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-La cliente souhaite un logiciel développé en python lui permettant de centraliser les différents sites de ses clients. Ils devront être regroupé sur un dashboard avec des indicateurs de performances comme un indicateur sur l'état des sites avec par exemple:
-* La joignabilité 
-* Les perfomances sont-elles suffisantes
-* L'état de fonctionnement
+Le client souhaite un logiciel développé en python lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent comme:
+* La liste des suspects
+* Les différents lieux concernés
+* Les preuves (empreintes,analyse d'ADN,enregistrement audio et visuel,...)
 
 ### La Gestion des erreurs
 Le logiciel devra aussi être capable de fournir des indices sur ce qui pose problème avec par exemple un indicateur de performance qui pourrait fournir les délais ou temps de chargement de la page. Il devra aussi être capable de diagnostiquer si il s'agit d'une erreur dans le code du site avec par exemple une [Error 500](https://developer.mozilla.org/fr/docs/Web/HTTP/Status/500) en http, une erreur du coté serveur ou encore une erreur au niveau de la connectivité ip.
