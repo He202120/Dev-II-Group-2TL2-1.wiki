@@ -30,13 +30,19 @@ Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
 
 Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
 
+***
+
 ## Les utilisateurs et public cible
 Le programme sera exploité par M.Dupond et l'ensemble de ses collègues travaillant sur les enquêtes.  
+
+***
 
 ## Planification et organisation
 Les intervenants se sont accordés sur une réunion de feedback en début, milieu et fin de projet. Le projet sera réalisé sans contrainte de temps. La présentation sera réalisée par le groupe 2TM2-1 pour M.Dupond qui pourra évaluer l'avancée du projet et s'il y a des modifications a faire.
 
 En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enregistrement d'enquêtes et la visualisation de ses informations. M.Dupond devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
+
+***
 
 ## Demandes fonctionnelles
 
@@ -47,24 +53,36 @@ Le client souhaite un logiciel développé en python avec la possibilité de cr�
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 * Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
 
+***
+
 ### Implémentation supplémentaire pour les preuves
 
 M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un point de vue satellitaire à l'aide d'une interface, l'enqueteur voudrait aussi l'ajout d'enregistrement audio (intérrogatoire).
+
+***
 
 ### Outils complémentaire
 
 Le client souhaite un algorithme lui permettant de voir les probabilités qu'un suspect soit potentiellement coupable ou non. Il voudrait aussi la possibilité de pouvoir afficher une ligne temporelle sur les activités d'un suspect comme par exemple où se trouvait le suspect à une date et heure donnée.Pour se détendre avec ses collègues M.Dupond aimerait avoir un blog (chat textuel) où il pourrait plaisanter avec les autres enquêteurs. Pour pouvoir améliorer l'organisation des enquêtes il souhaiterait la création d'un agenda commun entre collègues.
 
+***
+
 ## Exigences non fonctionnel
 
 Etant donné que le client travail pour la police les interfaces et différents visuel du programme doivent être sobre et en conformité avec son métier. Il voudrait aussi que le programme soit réalisé en python et l'utilisation d'une classe générique pour les dossiers criminels. 
+
+***
 
 ### Système de notification
 
 Le client pourrait avoir la possibilité de recevoir des notifications sous forme SMS ou sous format mail pour la mise à jour de l'état d'une enquête. Cependant il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
 
+***
+
 ### Gestion de la maintenance 
 Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
+
+***
 
 ## Le coût du projet 
 Estimation du temps de travail: 50 heures  
