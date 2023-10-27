@@ -5,7 +5,7 @@ zanmo kenfack wilfried
 26 octobre 2023
 
 ## Description du client
-Mr Martin Dupond travaille dans la police depuis plus de 15 ans, il s'occupe plus particulièrement des enquêtes criminelles
+Mr Martin Dupond travaille dans la police depuis plus de 15 ans, il s'occupe plus particulièrement des enquêtes criminelles. Il se charge des enquêtes et enregistre toutes les informations qui la concerne.
 
 ## Objectif de la cliente
 Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer au développement Mme Durand souhaite faire développer une application permettant de centraliser la gestion de la maintenance de plusieurs site web sur une interface web. La maintenance lui prend énormement de temps ce qui a un impact sur le développement et donc une perte de clients potentiels. 
