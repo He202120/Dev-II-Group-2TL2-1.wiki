@@ -53,13 +53,9 @@ Le client souhaite un logiciel développé en python avec la possibilité de cr�
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
 * Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
 
-***
-
 ### Implémentation supplémentaire pour les preuves
 
 M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un point de vue satellitaire à l'aide d'une interface, l'enqueteur voudrait aussi l'ajout d'enregistrement audio (intérrogatoire).
-
-***
 
 ### Outils complémentaire
 
