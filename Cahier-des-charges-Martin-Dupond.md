@@ -1,6 +1,8 @@
 # Cahier des charges du projet de Mme Durand
-Charlier Martin  
-13 novembre 2023
+Charlier Martin<br>
+Ciamala Kombe Greg Mukendi<br>
+zanmo kenfack wilfried 
+26 octobre 2023
 
 ## Description de la cliente
 Mme Durand est une développeuse web full stack qui travaille en freelance depuis plus de 10 ans, elle fait du développement à la demande dans diverse technologie tel que :
