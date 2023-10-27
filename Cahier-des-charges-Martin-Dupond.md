@@ -36,7 +36,7 @@ Le programme sera exploité par M.Dupond et l'ensemble de ses collègues travail
 ## Planification et organisation
 Les intervenants se sont accordés sur une réunion de feedback en début, milieu et fin de projet. Le projet sera réalisé sans contrainte de temps. La présentation sera réalisée par le groupe 2TM2-1 pour M.Dupond qui pourra évaluer l'avancée du projet et s'il y a des modifications a faire.
 
-En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enregistrement d'enquêtes et la visualisation de ses informations. M.Dupont devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
+En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enregistrement d'enquêtes et la visualisation de ses informations. M.Dupond devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
 
 ## Demandes fonctionnelles
 
