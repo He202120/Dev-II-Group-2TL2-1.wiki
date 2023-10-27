@@ -53,8 +53,11 @@ M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un poin
 
 ### Outils complémentaire
 
+
 * Une interface qui va calculer automatiquement le pourcentage de probabilité qu'un suspect soit potentiellement coupable
-* 
+* Un agenda commun entre enquêteurs pour s'organiser sur les enquêtes
+* Un blog détente accessible à tous
+* Une ligne temporelle sur les activités d'un suspect
 
 ### Système de notification
 La cliente souhaite avoir la possibilité de recevoir des notifications sous forme SMS pour les erreurs urgentes ou sous format mail pour les moins urgentes. Cependant,  il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
