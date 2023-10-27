@@ -53,18 +53,19 @@ M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un poin
 
 ### Outils complémentaire
 
+Le client souhaite un algorithme lui permettant de voir les probabilités qu'un suspect soit potentiellement coupable ou non. Il voudrait aussi la possibilité de pouvoir afficher une ligne temporelle sur les activités d'un suspect comme par exemple où se trouvait le suspect à une date et heure donnée.Pour se détendre avec ses collègues M.Dupond aimerait avoir un blog (chat textuel) où il pourrait plaisanter avec les autres enquêteurs. Pour pouvoir améliorer l'organisation des enquêtes il souhaiterait la création d'un agenda commun entre collègues.
 
-* Une interface qui va calculer automatiquement le pourcentage de probabilité qu'un suspect soit potentiellement coupable
-* Un agenda commun entre enquêteurs pour s'organiser sur les enquêtes
-* Un blog détente accessible à tous
-* Une ligne temporelle sur les activités d'un suspect
+## Exigences non fonctionnel
+
+Etant donné que le client travail pour la police les interfaces et différents visuel du programme doivent être sobre et en conformité avec son métier. Il voudrait aussi que le programme soit réalisé en python et l'utilisation d'une classe générique pour les dossiers criminels. 
 
 ### Système de notification
-La cliente souhaite avoir la possibilité de recevoir des notifications sous forme SMS pour les erreurs urgentes ou sous format mail pour les moins urgentes. Cependant,  il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
+
+Le client pourrait avoir la possibilité de recevoir des notifications sous forme SMS ou sous format mail pour la mise à jour de l'état d'une enquête. Cependant il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
 
 ### Gestion de la maintenance 
-La cliente souhaite prendre en main la maintenance si le logiciel est bien développé en python.
+Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
 
 ## Le coût du projet 
-Estimation du temps de travail: 300 heures
-tarif par heure: 25€/h
+Estimation du temps de travail: 50 heures
+tarif par heure: 52€/h
