@@ -31,12 +31,12 @@ Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
 Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
 
 ## Les utilisateurs et public cible
-Le programme sera exploité par M.Dupond et ses collègues travaillant aussi sur les enquêtes. 
+Le programme sera exploité par M.Dupond et l'ensemble de ses collègues travaillant sur les enquêtes.  
 
 ## Planification et organisation
-Les intervenants se sont accordés sur une réunion de feedback toutes les deux semaines, le projet devra être réalisé pour la seconde moitié de décembre. La présentation sera réalisée par M.Charlier pour Mme.Durand qui pourra évaluer l'avancée du projet et si il y a des modifications a faire.
+Les intervenants se sont accordés sur une réunion de feedback en début, milieu et fin de projet. Le projet sera réalisé sans contrainte de temps. La présentation sera réalisée par le groupe 2TM2-1 pour M.Dupond qui pourra évaluer l'avancée du projet et s'il y a des modifications a faire.
 
-En ce qui concerne le MVP il regroupera les fonctionnalités de base comme le dashboard avec l'indicateur de performances et la détection des erreurs. Mme Durand devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
+En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enregistrement d'enquêtes et la visualisation de ses informations. M.Dupont devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
 
 ## Demandes fonctionnelles
 
