@@ -41,7 +41,7 @@ En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enr
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-Le client souhaite un logiciel développé en python avec la possibilité de créer, se connecter sur plusieurs profils et lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent comme:
+Le client souhaite un logiciel développé en python avec la possibilité de créer, se connecter sur plusieurs profils et lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent, telles que:
 * La liste des suspects
 * Les différents lieux concernés
 * Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
