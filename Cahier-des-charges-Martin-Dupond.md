@@ -27,6 +27,7 @@ L'objectif final est de pouvoir obtenir et optimiser son temps, pouvant être r�
 
 ## Les intervenants
 Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
+
 Le prestataire est le groupe 2TM2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
 
 ## Les utilisateurs et public cible
