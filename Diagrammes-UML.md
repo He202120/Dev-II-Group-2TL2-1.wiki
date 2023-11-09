@@ -8,4 +8,4 @@ Nous avons choisi de séparer les différentes données qui regroupaient une enq
 
 ## Schéma architecture
 
-![image](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528729/b78d0949-2d3c-4ef2-81b9-25412d1f41c9)
+![Capture d'écran 2023-11-09 133406](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528653/676a77e6-138f-4b88-acd9-2760b2a77ff8)
