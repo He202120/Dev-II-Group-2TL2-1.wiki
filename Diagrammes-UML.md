@@ -9,3 +9,9 @@ Nous avons choisi de séparer les différentes données d'une enquête en plusie
 ## Schéma architecture
 
 ![Capture d'écran 2023-11-09 133406](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528653/676a77e6-138f-4b88-acd9-2760b2a77ff8)
+
+Ce schéma structure en détails les éléments essentiels qui seront utilisé pour implémenter la solution final. Il est séparé en 3 groupes distinct correspondant chacun à infrastructure importante: le **réseau interne** de la police, l'**internet** et les différentes **APIs** utilisées.
+
+Le réseau internet regroupera une grande majorité des éléments nécessaire aux projets; l'on parle ici du logiciel intégré à chaque ordinateur correspondant ainsi qu'une base de données interne possédant les informations des enquêtes, des témoins, des suspects, des lieus, etc.
+
+Pour pouvoir accéder aux APIs (google maps, gouvernement,...), une connexion internet est nécessaire se qui oblige un passage sur ce dernier. Les APIs permettront utilisé sont elles mêmes relié à des bases de données regroupant des informations sur divers sujets pouvant être utilisé dans notre projet, ces derniers pourront nous aider à: construire des maps interactifs, obtenir les nationalités de tous les pays reconnus,...
