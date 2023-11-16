@@ -17,7 +17,8 @@
         setRue(self, valeur): Modifie la rue et le numéro du lieu.
     """
 
-Pour la classe Personne:
+Pour la classe Personne:  
+
     """
     Cette classe représente une personne avec diverses informations telles que le nom, le prénom, l'âge, l'adresse,
     le numéro de téléphone, la nationalité et le code d'identité.
