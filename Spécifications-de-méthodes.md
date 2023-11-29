@@ -1,4 +1,4 @@
-# Spécifications de Charlier Martin
+# Spécifications de Martin
 ##  Spécifications de la classe "Personne"
 ### Méthode 1 : set_age(self,date)
 Modifie la date de naissance d'une personne (en utilisant la classe Date).    
@@ -20,6 +20,11 @@ POST: Renvoie une chaine représentant le nom et le prénom d'une personne
 Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, son num de maison  
 PRE: -  
 POST: Renvoie une chaine représentant l'addresse d'une personne
+# Spécifications de Wilfried
+## Spécifications de la classe "Lieu"
+# Spécifications de Greg
+## Spécifications de la classe "Enquete"
+
 
 
 
