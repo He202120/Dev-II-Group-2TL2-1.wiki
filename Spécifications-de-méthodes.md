@@ -21,28 +21,28 @@ Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, so
 PRE: -  
 POST: Renvoie une chaine représentant l'addresse d'une personne
 # Spécifications de Wilfried
-## Spécifications de la classe "Lieu"
+## Spécifications de la classe "Preuve"
 
-### Méthode 1 : set_age(self,date)
-Modifie la date de naissance d'une personne (en utilisant la classe Date).    
+### Méthode 1 : get_type(self)
+obtient le type d'une preuve en fonction du pseudo     
+PRE: aucune   
+POST: Renvoie le type d' une preuve   
+### Méthode 2 : get_pseudo(self)
+Obtient le nom d'une preuve en fonction du type 
+PRE: aucun
+POST: revoie le nom de la preuve    
+### Méthode 3 : get_date(self)
+obtient la date a la qu'elle on a ajouter la preuve en question.    
 PRE: Le format Jour-Mois-Année doit être respecté  
-POST: Renvoie True si le format est un respecté, False sinon  
-### Méthode 2 : get_age(self)
-Obtient l'age grâce à la date de naissance de la personne  
-PRE: -  
-POST: Renvoie l'age de la personne    
-### Méthode 3 : get_nationnalite(self)
-Obtient la nationnalité d'une personne grâce à l'id nationnalité de la personne.  
-PRE: -  
-POST: Renvoie la nationnalité d'un personne  
-###  Méthode 4 : nom_complet(self)
-Renvoie le nom et le prénom d'une personne en une phrase
-PRE: -  
-POST: Renvoie une chaine représentant le nom et le prénom d'une personne  
-### Méthode 5 : get_addresse(self)
-Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, son num de maison  
-PRE: -  
-POST: Renvoie une chaine représentant l'addresse d'une personne
+POST: Renvoie True si le format est  respecté, False sinon 
+###  Méthode 4 : get_id(self)
+obtient l'id d'une preuve 
+PRE: aucun 
+POST: Renvoie l'id d'une preuve   
+### Méthode 5 : get_lieu(self)
+permet d'avoir le lieu où à été trouver une preuve 
+PRE: aucun
+POST: Renvoie une chaine représentant le lieu
 
 
 
