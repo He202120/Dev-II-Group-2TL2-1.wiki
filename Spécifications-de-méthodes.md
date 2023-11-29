@@ -36,12 +36,12 @@ obtient la date a la qu'elle on a ajouter la preuve en question.
 PRE: Le format Jour-Mois-Année doit être respecté  
 POST: Renvoie True si le format est  respecté, False sinon 
 ###  Méthode 4 : get_id(self)
-obtient l'id d'une preuve 
-PRE: aucun 
+obtient l'id d'une preuve   
+PRE: aucun   
 POST: Renvoie l'id d'une preuve   
 ### Méthode 5 : get_lieu(self)
-permet d'avoir le lieu où à été trouver une preuve 
-PRE: aucun
+permet d'avoir le lieu où à été trouver une preuve   
+PRE: aucun  
 POST: Renvoie une chaine représentant le lieu
 
 
