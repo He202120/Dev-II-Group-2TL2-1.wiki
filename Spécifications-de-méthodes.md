@@ -48,7 +48,7 @@ POST: Renvoie une chaine représentant le lieu
 
 
 # Spécifications de Greg
-## Spécifications de la classe "Enquete"
+## Spécifications de la classe "[Enquete](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)"
 
 ### Méthode 1 : get_enquete_type(self)
 obtient le type d'une enquête (infractions , délits ,crimes) grâce au niveau de gravité  
