@@ -28,8 +28,8 @@ obtient le type d'une preuve en fonction du pseudo
 PRE: aucune   
 POST: Renvoie le type d' une preuve   
 ### Méthode 2 : get_pseudo(self)
-Obtient le nom d'une preuve en fonction du type 
-PRE: aucun
+Obtient le nom d'une preuve en fonction du type   
+PRE: aucun  
 POST: revoie le nom de la preuve    
 ### Méthode 3 : get_date(self)
 obtient la date a la qu'elle on a ajouter la preuve en question.    
