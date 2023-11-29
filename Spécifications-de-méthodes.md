@@ -9,10 +9,10 @@ Obtient l'age grâce à la date de naissance de la personne
 PRE: -  
 POST: Renvoie l'age de la personne    
 ### Méthode 3 : getNationnalite(self)
-Obtient la nationnalité d'une parce grâce à l'id nationnalité de la personne.  
+Obtient la nationnalité d'une personne grâce à l'id nationnalité de la personne.  
 PRE: -  
 POST: Renvoie la nationnalité d'un personne  
-###  
+###  Méthode 4 : 
   
 
 
