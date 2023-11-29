@@ -1,5 +1,5 @@
 # Spécifications de Martin
-##  Spécifications de la classe "Personne"
+##  Spécifications de la classe "[Personne](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Personne.py)"
 ### Méthode 1 : set_age(self,date)
 Modifie la date de naissance d'une personne (en utilisant la classe Date).    
 PRE: Le format Jour-Mois-Année doit être respecté  
