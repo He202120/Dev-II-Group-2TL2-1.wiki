@@ -21,7 +21,7 @@ Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, so
 PRE: -  
 POST: Renvoie une chaine représentant l'addresse d'une personne
 # Spécifications de Wilfried
-## Spécifications de la classe "Preuve"
+## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 
 ### Méthode 1 : get_type(self)
 obtient le type d'une preuve en fonction du pseudo     
