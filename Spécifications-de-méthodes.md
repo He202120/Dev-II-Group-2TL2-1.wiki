@@ -55,20 +55,20 @@ obtient le type d'une enquête (infractions , délits ,crimes) grâce au niveau 
 PRE: aucun   
 POST: renvoie le type d'une enquête   
 ### Méthode 2 : get_niv_gravit(self)
-permet de recevoir le degré de gravité
-PRE: aucun  
+permet de recevoir le degré de gravité  
+PRE: aucun    
 POST: revoie le chiffre correspondant au niveau de gravité   
 ### Méthode 3 : get_date(self)
-obtient la date a la qu'elle on a ajouter l'enquête en question.    
-PRE: Le format Jour-Mois-Année doit être respecté  
+obtient la date a la qu'elle on a ajouter l'enquête en question.      
+PRE: Le format Jour-Mois-Année doit être respecté    
 POST: Renvoie True si le format est  respecté, False sinon 
 ###  Méthode 4 : get_id(self)
-obtient l'id d'une enquête   
-PRE: aucun   
+obtient l'id d'une enquête     
+PRE: aucun     
 POST: Renvoie l'id d'une enquête   
 ### Méthode 5 : get_liste_preuve(self)
-obtient la liste des preuves pour une enquête  
-PRE: aucun  
+obtient la liste des preuves pour une enquête    
+PRE: aucun    
 POST: Renvoie une liste de toutes les preuves pour une enquête 
 
 
