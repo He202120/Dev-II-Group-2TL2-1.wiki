@@ -6,7 +6,7 @@ PRE: Le format Jour-Mois-Année doit être respecté
 POST: Renvoie True si le format est un respecté, False sinon  
 ### Méthode 2 : getAge(self)
 Obtient l'age grâce à la date de naissance de la personne  
-PRE: -
+PRE: -  
 POST: Renvoie l'age de la personne    
 ### Méthode 3 : getNationnalite(self)
 Obtient la nationnalité d'une parce grâce à l'id nationnalité de la personne.  
