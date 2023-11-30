@@ -3,10 +3,10 @@
 ### Méthode 1 : set_age(self,date)
 Modifie la date de naissance d'une personne (en utilisant la classe Date).    
 PRE: Le format Jour-Mois-Année doit être respecté  
-POST: Renvoie True si le format est un respecté, False sinon  
+POST: Va assigner une instance de la classe Date à un attribut de la classe Personne  
 ### Méthode 2 : get_age(self)
-Obtient l'age grâce à la date de naissance de la personne  
-PRE: -  
+Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
+PRE: - 
 POST: Renvoie l'age de la personne    
 ### Méthode 3 : get_nationnalite(self)
 Obtient la nationnalité d'une personne grâce à l'id nationnalité de la personne.  
