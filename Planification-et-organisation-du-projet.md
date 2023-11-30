@@ -10,8 +10,14 @@ Pour ce qui est du projet nous avions bien avancé sur les premières étapes te
 * Nous sommes tous attiré par les nouveautés en ce qui concerne la programmation (bibliothèque nous facilitant le code, implémentation plus optimisée)
 ## Nos faiblesses sont : 
 * Trop grosse quantité de travail en un cours lapse de temps ce qui peu entrainer au dégout 
-* Mauvaise gestion des différentes étapes de notre projet
+* Mauvaise gestion du temps des différentes étapes de notre projet
 * Manque d'utilisation du répository github
+* Parfois, nous nous éparpillons dans différentes direction car nous voulions implémenter trop de fonctionnalités à notre projet 
+
+# Améliorons tout ça !
+Pour ce qui est de la quantité de travail en un cours lapse de temps, nous devrons répartir les différentes étapes du projet sur un ligne temporelle nous permettant d'implémenter notre code de façon régulière et non d'un seul bloc. En ce qui concerne l'éparpillement du projet nous devrons noter toutes les implémentations que nous souhaitons faire et décider lesquelles peuvent être réalisable pour éviter de perte du temps sur des implémentations trop difficiles pour notre niveau actuel. Le manque d'utilisation du répository github n'a pas été tellement une faille pour notre groupe car nous utilisions discord pour stocker les différentes version de notre projet (pas du tout optimisé pour) pour améliorer cela github serait franchement utile pour la historique des différentes versions de notre projet.  
+
+En conclusion, nous avons du mal à exploiter les outils qui nous sont proposés et la gestion de notre temps de travaille car nous adorons travailler ensemble pendant de longue heures (pas que pour travailler) et parfois nous voulons trop faire ce qui peut nous faire dévier de notre but principal. Tout cela reste a améliorer pour nos futurs projets.    
 
 
 
