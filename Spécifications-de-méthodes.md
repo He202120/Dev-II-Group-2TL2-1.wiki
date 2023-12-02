@@ -38,7 +38,7 @@ Permet de sélectionner le type de preuve parmi une liste de types prédéfinis 
 PRE : -  
 POST : Enregistre afin de faciliter la classification.   
 ###  Méthode 4 :Source(self)    
-indiquer la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.  
+indique la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.  
 PRE : -  
 POST : Enregistre la preuve afin d'assurer la traçabilité de la preuve.        
 ### Méthode 5 : Liens(self)    
