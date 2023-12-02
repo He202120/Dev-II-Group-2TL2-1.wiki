@@ -9,14 +9,14 @@ Obtient l'age contenue dans la classe date grâce à la date de naissance de la 
 PRE: - 
 POST: Renvoie l'age de la personne 
 ## Spécifications de la classe lieu   
-### Méthode 3 : creer_map(self,nom_ville, nom_rue, numero_maison)
-Crée un carte intéractive et la stock dans un fichier html et génère une erreur si un des champs renseigné n'est pas trouvé.   
-PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
-POST: Permet de stocker dans un attibut de la classe lieux un l'ouverture d'un fichier html  
-###  Méthode 4 : nom_complet(self)
-Renvoie le nom et le prénom d'une personne en une phrase
+### Méthode 3 : creer_map(self)
+Crée un carte du monde se focalisant sur le lieu donné et la stock dans un fichier html.   
 PRE: -  
-POST: Renvoie une chaine représentant le nom et le prénom d'une personne  
+POST: Permet de stocker dans un attribut de la classe lieux une commande pour ouvrir le fichier html contenant le carte  
+###  Méthode 4 : lat_long(self,nom_ville, nom_rue, numero_maison)
+Renvoie la latitude et la longitude d'un endroit grâce au nom de la ville, le nom de la rue, le numéro de maison.  
+PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
+POST: Renvoie une chaine contenant la latitude et la longitude d'un lieu   
 ### Méthode 5 : get_addresse(self)
 Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, son num de maison  
 PRE: -  
