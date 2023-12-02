@@ -27,24 +27,24 @@ POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans l
 
 ### Méthode 1 : contexte(self)
 contient des informations sur le contexte dans lequel la preuve a été collectée
-PRE: - 
-POST: renvoi les informations enregistré pour comprendre l'importance de la preuve dans le cadre de l'enquête. 
-### Méthode 2 : Notes(self)
-contient  les remarques, observations ou détails supplémentaires pertinents à la preuve  
+PRE: -     
+POST: renvoi les informations enregistré pour comprendre l'importance de la preuve dans le cadre de l'enquête.   
+### Méthode 2 : Notes(self)   
+contient  les remarques, observations ou détails supplémentaires pertinents à la preuve    
+PRE: -    
+POST: renvoi des informations complémentaires si nécessaire dans le cadre de l'enquête     
+### Méthode 3 : Type_de_preuve(self)  
+permet de  sélectionner la preuve  parmi une liste de types prédéfinis (document, témoignage, élément physique, etc.)    
 PRE: -  
-POST: renvoi des informations complémentaires si nécessaire dans le cadre de l'enquête   
-### Méthode 3 : Type_de_preuve(self)
-permet de  sélectionner la preuve  parmi une liste de types prédéfinis (document, témoignage, élément physique, etc.)  
-PRE: -
-POST: enregistre en fin de  faciliter la classification
-###  Méthode 4 :Source(self)
- Doit indiquer la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.   
-PRE: -  
-POST: enregistre la preuve enfin d'assurer la traçabilité de la preuve     
-### Méthode 5 : Liens(self)
-Doit inclure des références ou des liens valides vers d'autres données ou sources liées à la preuve   
-PRE: - 
-POST: permettent de connecter la preuve à d'autres informations pertinentes
+POST: enregistre en fin de  faciliter la classification  
+###  Méthode 4 :Source(self)  
+ Doit indiquer la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.     
+PRE: -    
+POST: enregistre la preuve enfin d'assurer la traçabilité de la preuve       
+### Méthode 5 : Liens(self)  
+Doit inclure des références ou des liens valides vers d'autres données ou sources liées à la preuve     
+PRE: -   
+POST: permettent de connecter la preuve à d'autres informations pertinentes  
 
 
 
