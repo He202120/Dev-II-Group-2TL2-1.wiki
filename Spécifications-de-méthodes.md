@@ -52,12 +52,12 @@ POST : Permettent de connecter la preuve à d'autres informations pertinentes
 # Spécifications de Greg
 ## Spécifications de la classe "[Enquete](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)"
 
-### Méthode 1 : get_enquete_type(self)
-obtient le type d'une enquête (infractions , délits ,crimes) grâce au niveau de gravité  
-PRE: aucun   
-POST: renvoie le type d'une enquête   
-### Méthode 2 : get_niv_gravit(self)
-permet de recevoir le degré de gravité  
+### Méthode 1 : pourcentage_coupable_suspect(self)
+Va calculer en fonction des alibis et des informations sur l'enquete le pourcentage de chance qu'un suspect soit coupable 
+PRE: - 
+POST: renvoie une liste composée des suspectes et du pourcentage de chance qu'il soit coupable 
+### Méthode 2 : degres_infraction(self)
+  
 PRE: aucun    
 POST: revoie le chiffre correspondant au niveau de gravité   
 ### Méthode 3 : get_date(self)
