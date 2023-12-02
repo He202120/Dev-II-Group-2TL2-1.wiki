@@ -51,13 +51,12 @@ POST : Permettent de connecter la preuve à d'autres informations pertinentes
 
 # Spécifications de Greg
 ## Spécifications de la classe "[Enquete](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)"
-
-### Méthode 1 : pourcentage_coupable_suspect(self)
-Va calculer en fonction des alibis et des informations sur l'enquete le pourcentage de chance qu'un suspect soit coupable 
-PRE: - 
-POST: renvoie une liste composée des suspectes et du pourcentage de chance qu'il soit coupable 
+### Méthode 1 : pourcentage_coupable_suspect(self)  
+Va calculer en fonction des alibis et des informations sur l'enquete le pourcentage de chance qu'un suspect soit coupable   
+PRE: -   
+POST: renvoie une liste composée des suspectes et du pourcentage de chance qu'il soit coupable   
 ### Méthode 2 : type_infraction(self)
-En fonction du nom de l'enquête renseigné on reçoit le type d'infraction 
+En fonction du nom de l'enquête renseigné on reçoit le type d'infraction  
 PRE: -   
 POST: Renvoie le type d'infraction (contravention, délit, crime)  
 ### Méthode 3 : get_date(self)
