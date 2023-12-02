@@ -11,9 +11,9 @@ POST: Renvoie l'age de la personne
 ## Spécifications de la classe lieu   
 ### Méthode 3 : creer_map(self,nom_ville, nom_rue, numero_maison)
 Crée un carte intéractive et la stock dans un fichier html.  
-PRE: nom_ville: le nom de la ville  
-     nom_rue: le nom de la rue  
-     numero_maison: le numéro de la maison  
+PRE: - nom_ville: le nom de la ville  
+     - nom_rue: le nom de la rue  
+     - numero_maison: le numéro de la maison  
 POST: Permet de stocker dans un attibut de la classe lieux un l'ouverture d'un fichier html  
 ###  Méthode 4 : nom_complet(self)
 Renvoie le nom et le prénom d'une personne en une phrase
