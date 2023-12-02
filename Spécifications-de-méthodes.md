@@ -56,10 +56,10 @@ POST : Permettent de connecter la preuve à d'autres informations pertinentes
 Va calculer en fonction des alibis et des informations sur l'enquete le pourcentage de chance qu'un suspect soit coupable 
 PRE: - 
 POST: renvoie une liste composée des suspectes et du pourcentage de chance qu'il soit coupable 
-### Méthode 2 : degres_infraction(self)
-  
-PRE: aucun    
-POST: revoie le chiffre correspondant au niveau de gravité   
+### Méthode 2 : type_infraction(self)
+En fonction du nom de l'enquête renseigné on reçoit le type d'infraction 
+PRE: -   
+POST: Renvoie le type d'infraction (contravention, délit, crime)  
 ### Méthode 3 : get_date(self)
 obtient la date a la qu'elle on a ajouter l'enquête en question.      
 PRE: Le format Jour-Mois-Année doit être respecté    
