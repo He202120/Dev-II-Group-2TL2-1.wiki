@@ -17,10 +17,11 @@ POST: Permet de stocker dans un attribut de la classe lieux une commande pour ou
 Renvoie la latitude et la longitude d'un endroit grâce au nom de la ville, le nom de la rue, le numéro de maison.  
 PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
 POST: Renvoie une chaine contenant la latitude et la longitude d'un lieu   
-### Méthode 5 : get_addresse(self)
-Obtient l'addresse complete d'une personne grâce à son code postal, sa rue, son num de maison  
+## Spécification de la classe Enquete
+### Méthode 5 : is_meme_addresse(self,id_enquete1,)
+Prends deux id d'enquete et nous dit si les enquetes se trouvent sur dans la même ville  
 PRE: -  
-POST: Renvoie une chaine représentant l'addresse d'une personne
+POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville
 # Spécifications de Wilfried
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 
