@@ -18,7 +18,7 @@ Renvoie la latitude et la longitude d'un endroit grâce au nom de la ville, le n
 PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
 POST: Renvoie une chaine contenant la latitude et la longitude d'un lieu   
 ## Spécification de la classe Enquete
-### Méthode 5 : is_meme_addresse(self,id_enquete1,)
+### Méthode 5 : is_meme_addresse(self,id_enquete1)
 Prends deux id d'enquete et nous dit si les enquetes se trouvent sur dans la même ville  
 PRE: -  
 POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville
