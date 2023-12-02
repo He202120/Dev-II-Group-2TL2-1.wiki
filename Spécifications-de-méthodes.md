@@ -26,7 +26,7 @@ POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans l
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 
 ### Méthode 1 : contexte(self)
-contient des informations sur le contexte dans lequel la preuve a été collectée
+contient des informations sur le contexte dans lequel la preuve a été collectée  
 PRE: -     
 POST: renvoi les informations enregistré pour comprendre l'importance de la preuve dans le cadre de l'enquête.   
 ### Méthode 2 : Notes(self)   
