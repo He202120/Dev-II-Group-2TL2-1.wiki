@@ -10,7 +10,7 @@ PRE: -
 POST: Renvoie l'age de la personne 
 ## Spécifications de la classe lieu   
 ### Méthode 3 : creer_map(self)
-Crée un carte du monde se focalisant sur le lieu donné et la stock dans un fichier html.   
+Crée un carte du monde se focalisant sur la latitude et la longitude et la stock dans un fichier html.   
 PRE: -  
 POST: Permet de stocker dans un attribut de la classe lieux une commande pour ouvrir le fichier html contenant le carte  
 ###  Méthode 4 : lat_long(self,nom_ville, nom_rue, numero_maison)
