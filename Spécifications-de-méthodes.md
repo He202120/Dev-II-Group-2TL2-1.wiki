@@ -7,11 +7,14 @@ POST: Va assigner une instance de la classe Date à un attribut de la classe Per
 ### Méthode 2 : get_age(self)
 Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
 PRE: - 
-POST: Renvoie l'age de la personne    
-### Méthode 3 : get_nationnalite(self)
-Obtient la nationnalité d'une personne grâce à l'id nationnalité de la personne.  
-PRE: -  
-POST: Renvoie la nationnalité d'un personne  
+POST: Renvoie l'age de la personne 
+## Spécifications de la classe lieu   
+### Méthode 3 : creer_map(self,nom_ville, nom_rue, numero_maison)
+Crée un carte intéractive et la stock dans un fichier html.  
+PRE: nom_ville: le nom de la ville  
+     nom_rue: le nom de la rue  
+     numero_maison: le numéro de la maison  
+POST: Permet de stocker dans un attibut de la classe lieux un l'ouverture d'un fichier html  
 ###  Méthode 4 : nom_complet(self)
 Renvoie le nom et le prénom d'une personne en une phrase
 PRE: -  
