@@ -25,26 +25,26 @@ POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans l
 # Spécifications de Wilfried
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 
-### Méthode 1 : get_type(self)
-obtient le type d'une preuve en fonction du pseudo     
-PRE: aucune   
-POST: Renvoie le type d' une preuve   
-### Méthode 2 : get_pseudo(self)
-Obtient le nom d'une preuve en fonction du type   
-PRE: aucun  
-POST: revoie le nom de la preuve    
-### Méthode 3 : get_date(self)
-obtient la date a la qu'elle on a ajouter la preuve en question.    
-PRE: Le format Jour-Mois-Année doit être respecté  
-POST: Renvoie True si le format est  respecté, False sinon 
-###  Méthode 4 : get_id(self)
-obtient l'id d'une preuve   
-PRE: aucun   
-POST: Renvoie l'id d'une preuve   
-### Méthode 5 : get_lieu(self)
-permet d'avoir le lieu où à été trouver une preuve   
-PRE: aucun  
-POST: Renvoie une chaine représentant le lieu
+### Méthode 1 : contexte(self)
+contient des informations sur le contexte dans lequel la preuve a été collectée
+PRE: - 
+POST: renvoi les informations enregistré pour comprendre l'importance de la preuve dans le cadre de l'enquête. 
+### Méthode 2 : Notes(self)
+contient  les remarques, observations ou détails supplémentaires pertinents à la preuve  
+PRE: -  
+POST: renvoi des informations complémentaires si nécessaire dans le cadre de l'enquête   
+### Méthode 3 : Type_de_preuve(self)
+permet de  sélectionner la preuve  parmi une liste de types prédéfinis (document, témoignage, élément physique, etc.)  
+PRE: -
+POST: enregistre en fin de  faciliter la classification
+###  Méthode 4 :Source(self)
+ Doit indiquer la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.   
+PRE: -  
+POST: enregistre la preuve enfin d'assurer la traçabilité de la preuve     
+### Méthode 5 : Liens(self)
+Doit inclure des références ou des liens valides vers d'autres données ou sources liées à la preuve   
+PRE: - 
+POST: permettent de connecter la preuve à d'autres informations pertinentes
 
 
 
