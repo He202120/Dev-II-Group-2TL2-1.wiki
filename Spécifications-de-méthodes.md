@@ -22,9 +22,9 @@ POST: Renvoie une chaine contenant la latitude et la longitude d'un lieu
 Prends deux id d'enquete et nous dit si les enquetes se trouvent sur dans la même ville  
 PRE: -  
 POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville
+
 # Spécifications de Wilfried
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
-
 ### Méthode 1 : contexte(self)  
 Contient des informations sur le contexte dans lequel la preuve a été collectée.  
 PRE : -  
@@ -45,9 +45,6 @@ POST : Enregistre la preuve afin d'assurer la traçabilité de la preuve.
 inclure des références ou des liens valides vers d'autres données ou sources liées à la preuve.  
 PRE : -  
 POST : Permettent de connecter la preuve à d'autres informations pertinentes    
-
-
-
 
 # Spécifications de Greg
 ## Spécifications de la classe "[Enquete](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)"
