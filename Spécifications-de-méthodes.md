@@ -57,7 +57,7 @@ En fonction du nom de l'enquête renseigné on reçoit le type d'infraction
 PRE: -   
 POST: Renvoie le type d'infraction (contravention, délit, crime)  
 ### Méthode 3 : liens_enquete(self)
-analyse les données de l'enquête, telle que les niveau d'infraction, les suspects, le lieu,... pour trouver les enquêtes potentiellement lié.      
+Trouve les enquête potentiellement lié en analysant les données de l'enquête courante.   
 PRE: -
 POST: Renvoie un objet clé/valeur avec les identifiants et nom des enquêtes en question.
 ###  Méthode 4 : historique(self)
