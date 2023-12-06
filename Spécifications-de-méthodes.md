@@ -61,7 +61,7 @@ Trouve les enquête potentiellement lié en analysant les données de l'enquête
 PRE: -   
 POST: Renvoie un objet clé/valeur avec les identifiants et nom des enquêtes en question.
 ###  Méthode 4 : historique(self)
-Nous donne l'historique des modifications apporté à l'enquête. 
+Nous donne l'historique des modifications apporté à l'enquête.   
 PRE: -   
 POST: Renvoie un historique de chaque changement porté sur l'enquête, donc le type de changement et son moment.
 ### Méthode 5 : classage(self)
