@@ -56,18 +56,18 @@ POST: renvoie une liste composée des suspectes et du pourcentage de chance qu'i
 En fonction du nom de l'enquête renseigné on reçoit le type d'infraction  
 PRE: -   
 POST: Renvoie le type d'infraction (contravention, délit, crime)  
-### Méthode 3 : get_date(self)
-obtient la date a la qu'elle on a ajouter l'enquête en question.      
-PRE: Le format Jour-Mois-Année doit être respecté    
-POST: Renvoie True si le format est  respecté, False sinon 
-###  Méthode 4 : get_id(self)
-obtient l'id d'une enquête     
-PRE: aucun     
-POST: Renvoie l'id d'une enquête   
-### Méthode 5 : get_liste_preuve(self)
-obtient la liste des preuves pour une enquête    
-PRE: aucun    
-POST: Renvoie une liste de toutes les preuves pour une enquête 
+### Méthode 3 : liens_enquete(self)
+analyse les données de l'enquête, telle que les niveau d'infraction, les suspects, le lieu,... pour trouver les enquêtes potentiellement lié.      
+PRE: -
+POST: Renvoie un objet clé/valeur avec les identifiants et nom des enquêtes en question.
+###  Méthode 4 : historique(self)
+Nous donne l'historique des modifications apporté à l'enquête. 
+PRE: -     
+POST: Renvoie un historique de chaque changement porté sur l'enquête, donc le type de changement et son moment.
+### Méthode 5 : classage(self)
+Nous permet de classer, déclasser ou mettre en spécial l'état d'une enquête    
+PRE: - 
+POST: Modifie l'état d'une enquête. Elle peut être classé, en cours, déclassé (on arrête les recherche) ou en attente (on la reporte pour une raison)
 
 
 
