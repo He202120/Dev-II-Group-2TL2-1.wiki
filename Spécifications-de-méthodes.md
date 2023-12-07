@@ -3,7 +3,7 @@
 ### Méthode 1 : set_age(self,date)
 Modifie la date de naissance d'une personne (en utilisant la classe Date).    
 PRE: Le format Jour-Mois-Année doit être respecté  
-POST: Va assigner une instance de la classe Date à un attribut de la classe Personne  
+POST: Va assigner un objet classe Date à un attribut de la classe Personne  
 ### Méthode 2 : get_age(self)
 Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
 PRE: - 
@@ -12,14 +12,14 @@ POST: Renvoie l'age de la personne
 ### Méthode 3 : creer_map(self)
 Crée un carte du monde se focalisant sur la latitude et la longitude et la stock dans un fichier html.   
 PRE: -  
-POST: Permet de stocker dans un attribut de la classe lieux une commande pour ouvrir le fichier html contenant le carte  
+POST: Va creer un fichier portant l'id de l'objet courant et y stocker la carte.html  
 ###  Méthode 4 : lat_long(self,nom_ville, nom_rue, numero_maison)
 Renvoie la latitude et la longitude d'un endroit grâce au nom de la ville, le nom de la rue, le numéro de maison.  
 PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
-POST: Renvoie une chaine contenant la latitude et la longitude d'un lieu   
+POST: modifie l'objet courant pour y ajouter la latitude et la longitude d'un lieu
 ## Spécification de la classe Enquete
 ### Méthode 5 : is_meme_addresse(self,id_enquete1)
-Prends deux id d'enquete et nous dit si les enquetes se trouvent sur dans la même ville  
+Prends l'id d'enquete de l'objet courant et l'id d'un autre objet nous dit si les enquetes se trouvent sur dans la même ville  
 PRE: -  
 POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville
 
