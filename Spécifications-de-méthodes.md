@@ -29,7 +29,7 @@ POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans l
 Contient des informations sur le contexte dans lequel la preuve a été collectée.  
 PRE : -  
 POST : Renvoie les informations enregistrées pour comprendre l'importance de la preuve dans le cadre de l'enquête.     
-### Méthode 2 : preuve_note(self)   
+### Méthode 2 : preuve_notes(self)   
 Contient les remarques, observations ou détails supplémentaires pertinents à la preuve.  
 PRE : -  
 POST : Renvoie des informations complémentaires si nécessaire dans le cadre de l'enquête.       
