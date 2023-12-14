@@ -26,7 +26,7 @@ POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans l
 # Spécifications de Wilfried
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 ### Méthode 1 : contexte(self)  
-Contient des informations sur le contexte dans lequel la preuve a été collectée.  
+Contient des informations permettant de spécifier les détails selon lesquels la preuve a été collectée.   
 PRE : -  
 POST : Renvoie les informations enregistrées pour comprendre l'importance de la preuve dans le cadre de l'enquête.     
 ### Méthode 2 : preuve_notes(self)   
@@ -36,7 +36,7 @@ POST : Renvoie des informations complémentaires si nécessaire dans le cadre de
 ### Méthode 3 : Type_de_preuve(self)    
 Permet de sélectionner le type de preuve parmi une liste de types prédéfinis (document, témoignage, élément physique, etc.).  
 PRE : -  
-POST : Enregistre afin de faciliter la classification.   
+POST : Renvoie un type précis de preuve pour faciliter l'avancement de l'enquête.      
 ###  Méthode 4 :Source_preuve(self)    
 indique la personne, l'endroit ou l'entité qui a fourni ou généré la preuve.  
 PRE : -  
@@ -44,7 +44,7 @@ POST : Enregistre la preuve afin d'assurer la traçabilité de la preuve.
 ### Méthode 5 : Liens_preuve(self)    
 inclure des références ou des liens valides vers d'autres données ou sources liées à la preuve.  
 PRE : -  
-POST : Permettent de connecter la preuve à d'autres informations pertinentes    
+POST : Fournit des éléments de référence et des informations supplémentaires pertinentes liées à la preuve     
 
 # Spécifications de Greg
 ## Spécifications de la classe "[Enquete](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)"
