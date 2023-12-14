@@ -6,9 +6,10 @@ PRE: -
 POST: Modifie l'attribut dateobj qui est objet de classe Date stocké dans l'objet courant.  
 RAISES: Renvoie une erreur ParamExceptionError si le format n'est pas respecté ou que la date se trouve dans le futur.  
 ### Méthode 2 : get_age(self)
-Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
-PRE: -   
-POST: Renvoie l'age de la personne qui est stocké dans l'objet courant  
+Calcule l'âge de la personne en utilisant la date actuelle et sa date de naissance.  
+PRE: Aucun  
+POST: Renvoie un entier représentant l'âge de la personne calculé en années en utilisant les attributs Jour, Mois, Année et dateactuel stocké dans l'objet dateobj  
+RAISES: Renvoie une erreur ValueError si la date de naissance de la personne est dans le futur.
 ## Spécifications de la classe [lieu](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cifications%20de%20la%20classe%20Lieu.py)   
 ### Méthode 3 : creer_map(self)
 Crée une carte du monde se focalisant sur les attributs latitude et la longitude stocké dans l'objet courant pour stocker la carte dans un fichier html.  
