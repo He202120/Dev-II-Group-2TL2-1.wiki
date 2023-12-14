@@ -10,13 +10,15 @@ PRE: -
 POST: Renvoie l'age de la personne qui est stocké dans l'objet courant  
 ## Spécifications de la classe lieu   
 ### Méthode 3 : creer_map(self)
-Crée un carte du monde se focalisant sur la latitude et la longitude et la stock dans un fichier html.   
+Crée une carte du monde se focalisant sur les attributs latitude et la longitude stocké dans l'objet courant pour stocker la carte dans un fichier html.  
 PRE: -  
-POST: Va creer un fichier portant l'id de l'objet courant et y stocker la carte.html  
+POST: Va creer un fichier portant l'id de l'objet courant et y stocker la carte.html.  
+RAISES: Renvoie une erreur NoLatLongError si l'objet courant ne possède pas de valeurs pour les attributs latitude et longitude. 
 ###  Méthode 4 : lat_long(self,nom_ville, nom_rue, numero_maison)
-Renvoie la latitude et la longitude d'un endroit grâce au nom de la ville, le nom de la rue, le numéro de maison.  
-PRE: nom_ville, nom_rue et numero_maison doivent être correctement orthographié et exister.  
-POST: modifie l'objet courant pour y ajouter la latitude et la longitude d'un lieu
+Va modifier les attributs latitude et la longitude d'un endroit grâce aux attributs nom de la ville, le nom de la rue, et le numéro de maison qui sont stocké dans l'objet courant.  
+PRE: lors de l'initialisation, les attributs nom ville, nom rue et numero_maison doivent être correctement orthographiés et existés.  
+POST: Modifie l'objet courant pour y ajouter la latitude et la longitude d'un lieu dans leurs attributs respectifs.  
+RAISES: Renvoie une erreur ParamExceptionError si il y a une erreur dans les paramètres ou si aucun lieu n'a été trouvé.
 ## Spécification de la classe Enquete
 ### Méthode 5 : is_meme_addresse(self,id_enquete1)
 Prends l'id d'enquete de l'objet courant et l'id d'un autre objet nous dit si les enquetes se trouvent sur dans la même ville  
