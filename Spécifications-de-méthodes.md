@@ -6,7 +6,7 @@ PRE: Le format Jour-Mois-Année doit être respecté
 POST: Va assigner un objet classe Date à un attribut de la classe Personne  
 ### Méthode 2 : get_age(self)
 Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
-PRE: - 
+PRE: -   
 POST: Renvoie l'age de la personne 
 ## Spécifications de la classe lieu   
 ### Méthode 3 : creer_map(self)
