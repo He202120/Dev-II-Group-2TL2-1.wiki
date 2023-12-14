@@ -3,7 +3,7 @@
 ### Méthode 1 : set_age(self,date)
 Modifie la date de naissance d'une personne qui se trouve dans les attributs Jour, Mois, Année interne à l'objet dateobj de classe Date.  
 PRE: -   
-POST: Modifie l'attribut dateobj qui est un objet de classe Date stocké dans l'objet courant par les paramètre de cette fonstion jour_annif, mois_annif, annee_annif.  
+POST: Modifie l'attribut dateobj qui est un objet de classe Date stocké dans l'objet courant par les paramètre de cette fonction jour_annif, mois_annif, annee_annif.  
 RAISES: Renvoie une erreur ParamExceptionError si le format n'est pas respecté ou que la date se trouve dans le futur.  
 ### Méthode 2 : get_age(self)
 Calcule l'âge de la personne en utilisant la date actuelle et sa date de naissance.  
