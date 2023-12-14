@@ -10,7 +10,7 @@ Calcule l'âge de la personne en utilisant la date actuelle et sa date de naissa
 PRE: Aucun  
 POST: Renvoie un entier représentant l'âge de la personne calculé en années en utilisant les attributs Jour, Mois, Année et dateactuel stocké dans l'objet dateobj  
 RAISES: Renvoie une erreur ValueError si la date de naissance de la personne est dans le futur.
-## Spécifications de la classe [lieu](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cifications%20de%20la%20classe%20Lieu.py)   
+## Spécifications de la classe ["lieu"](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cifications%20de%20la%20classe%20Lieu.py)   
 ### Méthode 3 : creer_map(self)
 Crée une carte du monde se focalisant sur les attributs latitude et la longitude stocké dans l'objet courant pour stocker la carte dans un fichier html.  
 PRE: -  
