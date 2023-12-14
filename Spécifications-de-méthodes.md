@@ -23,10 +23,10 @@ POST: Modifie l'objet courant pour y ajouter la latitude et la longitude d'un li
 RAISES: Renvoie une erreur ParamExceptionError si il y a une erreur dans les paramètres ou si aucun lieu n'a été trouvé.
 ## Spécification de la classe Enquete
 ### Méthode 5 : is_meme_addresse(self,autre)
-Prends l'id d'enquete de l'objet courant et l'id d'un autre objet nous dit si les enquetes se trouvent dans la même ville  
+Prends l'objet courant et un autre objet de la classe Enquete nous dit si les enquetes se trouvent dans la même ville  
 PRE: -  
-POST: Renvoie une chaine avec les deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville  
-RAISES: Renvoie une erreur ParamExceptionError si le l'id de l'autre enquête n'existe pas.   
+POST: Renvoie une chaine avec l'id des deux enquetes et nous dis si elles sont dans la même ville ainsi que le nom de la ville  
+RAISES: Renvoie une erreur ParamExceptionError si autre n'est pas un objet de la classe Enquete.   
 # Spécifications de Wilfried
 ## Spécifications de la classe "[Preuve](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Preuve.py)"
 ### Méthode 1 : contexte(self)  
