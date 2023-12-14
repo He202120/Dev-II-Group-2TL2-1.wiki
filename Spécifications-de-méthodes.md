@@ -21,7 +21,7 @@ Va modifier les attributs latitude et la longitude d'un endroit grâce aux attri
 PRE: lors de l'initialisation, les attributs nom ville, nom rue et numero_maison doivent être correctement orthographiés et existés.  
 POST: Modifie l'objet courant pour y ajouter la latitude et la longitude d'un lieu dans leurs attributs respectifs.  
 RAISES: Renvoie une erreur ParamExceptionError si il y a une erreur dans les paramètres ou si aucun lieu n'a été trouvé.
-## Spécification de la classe Enquete
+## Spécification de la classe ["Enquete"](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Enquete.py)
 ### Méthode 5 : is_meme_addresse(self,autre)
 Prends l'objet courant et un autre objet de la classe Enquete nous dit si les enquetes se trouvent dans la même ville  
 PRE: -  
