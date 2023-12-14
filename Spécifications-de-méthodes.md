@@ -8,7 +8,7 @@ POST: Va assigner un objet classe Date à un attribut de la classe Personne
 Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
 PRE: -   
 POST: Renvoie l'age de la personne qui est stocké dans l'objet courant  
-## Spécifications de la classe lieu   
+## Spécifications de la classe [lieu](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cifications%20de%20la%20classe%20Lieu.py)   
 ### Méthode 3 : creer_map(self)
 Crée une carte du monde se focalisant sur les attributs latitude et la longitude stocké dans l'objet courant pour stocker la carte dans un fichier html.  
 PRE: -  
