@@ -7,7 +7,7 @@ POST: Va assigner un objet classe Date à un attribut de la classe Personne
 ### Méthode 2 : get_age(self)
 Obtient l'age contenue dans la classe date grâce à la date de naissance de la personne  
 PRE: -   
-POST: Renvoie l'age de la personne 
+POST: Renvoie l'age de la personne qui est stocké dans l'objet courant  
 ## Spécifications de la classe lieu   
 ### Méthode 3 : creer_map(self)
 Crée un carte du monde se focalisant sur la latitude et la longitude et la stock dans un fichier html.   
