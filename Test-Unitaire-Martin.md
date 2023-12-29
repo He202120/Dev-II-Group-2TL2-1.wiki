@@ -4,7 +4,7 @@ Voici un tableau excel qui présente les différents tests effectués sur les di
 ![image](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528729/04c6f5da-2b51-40ea-8519-ce45d569206e)
 ## Vidéo explicative
 Voici une nouvelle vidéo de démonstration des tests effectués et une explication du code coverage.  
-Voici le [lien](https://www.youtube.com/watch?v=WbqDEU3Te9Q) de la vidéo.
+Voici le [lien](https://www.youtube.com/watch?v=fnQetzoZH2o) de la vidéo.
 ## Bilan des testes
 Ils m'ont permis d'assouplir mon code au niveau du calcule de la latitude et longitude qui était de base dans 2 fonctions différentes. Ils m'ont aussi aidé à enlever des raises qui n'était pas spécialement nécessaire comme lorsque le programme ne parvennait pas a trouver la latitude et longitude d'un lieu.
 ## Lien vers le code
