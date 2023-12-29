@@ -5,3 +5,5 @@ Voici un tableau excel qui présente les différents tests effectués sur les di
 ## Vidéo explicative
 Voici une nouvelle vidéo de démonstration des tests effectués et une explication du code coverage.  
 Voici le [lien](https://www.youtube.com/watch?v=WbqDEU3Te9Q) de la vidéo.
+## Bilan des testes
+Ils m'ont permis d'assouplir mon code au niveau du calcule de la latitude et longitude qui était de base dans 2 fonctions différentes. Ils m'ont aussi aidé à enlever des raises qui n'était pas spécialement nécessaire comme lorsque le programme ne parvennait pas a trouver la latitude et longitude d'un lieu.
