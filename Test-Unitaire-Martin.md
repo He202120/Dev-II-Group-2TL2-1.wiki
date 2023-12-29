@@ -3,5 +3,5 @@
 Voici un tableau excel qui présente les différents tests effectués sur les différentes spécifications de Martin.  
 ![image](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528729/04c6f5da-2b51-40ea-8519-ce45d569206e)
 ## Vidéo explicative
-Voici une nouvelle vidéo de démonstration des tests effectués et une explication du code coverage.
+Voici une nouvelle vidéo de démonstration des tests effectués et une explication du code coverage.  
 Voici le [lien](https://www.youtube.com/watch?v=WbqDEU3Te9Q) de la vidéo.
