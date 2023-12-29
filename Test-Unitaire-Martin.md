@@ -11,3 +11,5 @@ Ils m'ont permis d'assouplir mon code au niveau du calcule de la latitude et lon
 [classe lieu](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cifications%20de%20la%20classe%20Lieu.py)  
 [classe personne](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/Sp%C3%A9cification%20de%20la%20classe%20Personne.py)  
 [test unitaire](https://github.com/He202120/Dev-II-Group-2TL2-1/blob/main/TestUnitaireMartin.py)
+## Coverage obtenu
+![image](https://github.com/He202120/Dev-II-Group-2TL2-1/assets/92528729/04544b68-5a80-4436-a405-5f8b28d8a062)
